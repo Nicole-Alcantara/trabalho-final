@@ -2,7 +2,7 @@ function login(){
     var nome = $('#nome').val()
     var senha = $('#senha').val()
 
-    if(nome && senha && nome === "admin" && senha === "admin"){
+    if(nome && senha && nome === "sex" && senha === "in the city"){
         const user = {
             name:nome,
             dataEntrada: new Date(),
@@ -10,7 +10,7 @@ function login(){
         };
 
         localStorage.setItem('usuario', JSON.stringify(user))
-        window.location.href = '../Loja/index.html'
+        window.location.href = '../menu/menu3d.html'
     }else{
         document.getElementById('error-modal').style.display = 'flex'
         document.getElementById('nome').style.borderBottom = '3px solid red'

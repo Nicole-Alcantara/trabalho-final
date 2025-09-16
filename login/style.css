@@ -6,7 +6,7 @@
 }
 
 body{
-    background-image: url('./images/bg.webp');
+    background-image: url('./images/ny.jpg');
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -101,15 +101,15 @@ input::placeholder{
 input:focus{
     border: none;
     outline: none;
-    color: #da7305;
+    color: #0a2435;
     font-size: 16px;
-    border-bottom: 2px solid #da7305;
+    border-bottom: 2px solid #0c4972;
 }
 
 .btn-login{
     padding: 5px;
     width: 81%;
-    background-color: #da7305;
+    background-color: #135f92;
     border-radius: 999px;
     border: none;
     border: 2px solid #001524;
