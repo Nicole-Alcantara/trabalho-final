@@ -2,7 +2,7 @@ function login(){
     var nome = $('#nome').val()
     var senha = $('#senha').val()
 
-    if(nome && senha && nome === "sex" && senha === "in the city"){
+    if(nome && senha && nome === "sex" && senha === "city"){
         const user = {
             name:nome,
             dataEntrada: new Date(),
