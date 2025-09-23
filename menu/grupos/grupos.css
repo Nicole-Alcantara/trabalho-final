@@ -37,6 +37,16 @@ nav a:hover {
     color: #fff;
 }
 
+.wrap-img{
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    overflow: hidden;
+    border: 6px solid #fff;
+    box-shadow: rgba(103, 206, 253, 0.961) 0px 5px 15px;
+}
 
 .img-s1 {
     width: 300px;
@@ -54,134 +64,73 @@ nav a:hover {
 
 #s2 {
     min-height: 100vh;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background-color: rgb(122, 6, 189);
-}
-
-
-
-.wrap-cards {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 20px;
-    padding: 20px;
-    flex-wrap: wrap;
-}
-
-.cardNosso {
-    background-color: #ddddddb9;
-    width: 300px;
-    height: 400px;
-    border-radius: 20px;
-    box-shadow: #3a06d7dd 0px 5px 100px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    padding: 20px;
-    gap: 10px;
-    text-align: center;
-}
-
-.cardNosso:hover {
-    background-color: #ffffffc2;
-    box-shadow: #ffffff7c 0px 5px 100px;
-    cursor: crosshair;
-}
-
-.cardNosso img {
-    border-radius: 15px;
-    background-color: white;
-    padding: 20px;
-}
-
-#s3 {
-    min-height: 100vh;
-    background-color: #00aa77;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.wrap-video {
-    width: 800px;
-    height: 500px;
-}
-
-.vd {
-    border-radius: 40px;
-    box-shadow: rgba(73, 127, 236, 0.664) 0px 50px 100px -20px, rgba(110, 120, 231, 0.678) 0px 30px 60px -30px, rgba(15, 68, 121, 0.751) 0px -2px 6px 0px inset;
-}
-
-
-.formulario {
-    background-color: transparent;
-    border: 2px solid #fff;
-    padding: 20px;
-    color: #ddd;
-    border-radius: 10px;
-    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
-    display: flex;
-    flex-direction: column;
-    align-items: left;
-    justify-content: center;
-    gap: 10px;
-}
-
-.formulario label {
-    margin-bottom: -6px;
-}
-
-.formulario input {
-    padding: 10px;
-    border-radius: 8px;
-    border: none;
-    border: 2px solid #fff;
-    background-color: transparent;
+    background-color: rgba(255, 0, 200, 0.76);
     color: #fff;
 }
 
-.formulario button {
-    padding: 10px;
-    border-radius: 8px;
-    opacity: 1;
+.wrap-cards{
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    overflow: hidden;
+    border: 6px solid #fff;
+    box-shadow: rgba(255, 255, 255, 0.961) 0px 5px 15px;
 }
 
-.formulario button:hover {
-    cursor: pointer;
-    opacity: 0.8;
+.cards-s2 {
+    width: 300px;
+    height: auto;
+    transition: all 200ms ease-in-out;
+}
+
+.cards-s2:hover {
+    transform: scale(1.2);
+}
+
+.wrap-words {
+    width: 40%;
 }
 
 
-footer {
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    background-color: #ddd;
-    padding: 10px;
+#s3 {
+    min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 20px;
+    background-color: rgba(2, 255, 23, 0.76);
+    color: #fff;
 }
 
-footer img {
+.wrap-video{
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border-radius: 100%;
-    transition: all 500ms ease-in-out;
+    overflow: hidden;
+    border: 6px solid #fff;
+    box-shadow: rgba(255, 255, 255, 0.961) 0px 5px 15px;
 }
 
-footer img:hover {
-    transform: rotate(360deg) scale(1.5);
-    cursor: pointer;
-    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+.video-s3 {
+    width: 300px;
+    height: auto;
+    transition: all 200ms ease-in-out;
+}
+
+.video-s3:hover {
+    transform: scale(1.2);
+}
+
+.wrap-words {
+    width: 40%;
 }
 
 .nav-link{
